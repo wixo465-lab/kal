@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة التوظيف - عون أمن خاص | الأجر القانوني SMIG</title>
+
+    <!-- استدعاء خط Cairo العصري للغة العربية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- استدعاء مكتبة الأيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- استدعاء مكتبة Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- إعدادات Tailwind المخصصة -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-slate-950">
+
+    <!-- ===================================================================== -->
+    <!-- الهيدر العلوي (Header) -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-50 bg-slate-950/95 backdrop-blur-md border-b border-slate-800 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
+            <!-- شعار الشركة -->
+            <a href="#" class="flex items-center gap-2.5 sm:gap-3 shrink-0">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-amber-500/15 border border-amber-500/40 text-amber-400 flex items-center justify-center text-xl">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div>
+                    <span class="block text-white font-black text-sm sm:text-lg leading-tight">الدرع للأمن الخاص</span>
+                    <span class="block text-slate-400 text-[10px] sm:text-xs font-semibold">بوابة التوظيف الرسمية</span>
+                </div>
+            </a>
+
+            <!-- أزرار التواصل السريع في الهيدر -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="tel:+212618531547"
+                   class="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold transition">
+                    <i class="fa-solid fa-phone text-amber-400"></i>
+                    <span dir="ltr" class="hidden sm:inline font-mono">0618531547</span>
+                    <span class="sm:hidden">اتصال</span>
+                </a>
+                <a href="https://wa.me/212618531547?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A8%D8%B9%D8%B6%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%81%D9%8A%20%D8%B4%D8%B1%D9%83%D8%AA%D9%83%D9%85%20%D9%88%D9%85%D8%A7%D9%87%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D8%B7"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-extrabold shadow-lg shadow-emerald-600/25 transition">
+                    <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
+                    <span>واتساب مباشر</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- القسم الرئيسي (Hero Section) -->
+    <!-- ===================================================================== -->
+    <section class="relative bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-white pt-12 sm:pt-16 pb-14 sm:pb-20 overflow-hidden">
+        <!-- خلفيات ضوئية خفيفة للتصميم العصري -->
+        <div class="absolute top-0 right-1/4 w-72 h-72 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-1/4 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-6">
+            <!-- شارة التوفر -->
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/15 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold text-emerald-300">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>مناصب شاغرة الآن للالتحاق الفوري</span>
+            </div>
+
+            <!-- العنوان الرئيسي -->
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight">
+                فرصة عمل مستقرة كـ <span class="text-amber-400">عون أمن خاص</span>
+            </h1>
+
+            <!-- النقاط الثلاث الكبيرة باللون الأبيض -->
+            <div class="max-w-3xl mx-auto bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-5 sm:p-7 text-right">
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3.5 text-white text-lg sm:text-2xl font-extrabold">
+                        <span class="w-3.5 h-3.5 rounded-full bg-white shrink-0 mt-2.5 shadow-sm"></span>
+                        <span>الأجر القانوني المضمون (SMIG)</span>
+                    </li>
+                    <li class="flex items-start gap-3.5 text-white text-lg sm:text-2xl font-extrabold">
+                        <span class="w-3.5 h-3.5 rounded-full bg-white shrink-0 mt-2.5 shadow-sm"></span>
+                        <span>العمل 8 ساعات (نهاري / ليلي / مرن)</span>
+                    </li>
+                    <li class="flex items-start gap-3.5 text-white text-lg sm:text-2xl font-extrabold">
+                        <span class="w-3.5 h-3.5 rounded-full bg-white shrink-0 mt-2.5 shadow-sm"></span>
+                        <span>التوظيف مفتوح للذكور والإناث</span>
+                    </li>
+                </ul>
+                <div class="mt-5 pt-4 border-t border-white/10 flex flex-wrap items-center gap-2 text-xs sm:text-sm font-bold text-slate-200">
+                    <i class="fa-solid fa-location-dot text-amber-400"></i>
+                    <span>مناطق العمل:</span>
+                    <span class="bg-white/10 px-3 py-1 rounded-full">القنيطرة</span>
+                    <span class="bg-white/10 px-3 py-1 rounded-full">الغرب والنواحي</span>
+                    <span class="bg-white/10 px-3 py-1 rounded-full">  سكان بورحمة</span>
+                </div>
+            </div>
+
+            <!-- أزرار الإجراء الرئيسية -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
+                <a href="https://wa.me/212618531547?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A8%D8%B9%D8%B6%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%81%D9%8A%20%D8%B4%D8%B1%D9%83%D8%AA%D9%83%D9%85%20%D9%88%D9%85%D8%A7%D9%87%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D8%B7"
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-500 text-white font-black text-base sm:text-lg px-8 py-4 rounded-2xl shadow-xl shadow-emerald-600/30 transition transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>تواصل مباشر عبر واتساب</span>
+                </a>
+
+                <a href="tel:+212618531547"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white text-slate-900 hover:bg-slate-100 font-black text-base sm:text-lg px-7 py-4 rounded-2xl shadow-lg transition">
+                    <i class="fa-solid fa-phone-volume text-emerald-600"></i>
+                    <span>اتصل الآن: <span dir="ltr" class="font-mono">0618531547</span></span>
+                </a>
+
+                <a href="#apply-form"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-amber-400 border border-slate-700 font-bold text-base px-6 py-4 rounded-2xl transition">
+                    <i class="fa-solid fa-file-signature"></i>
+                    <span>تعبئة الاستمارة</span>
+                </a>
+            </div>
+
+            <!-- التذكير الهام -->
+            <div class="max-w-2xl mx-auto bg-amber-500/15 border border-amber-400/40 text-amber-200 rounded-2xl px-4 py-3 text-xs sm:text-sm font-bold flex items-center justify-center gap-2">
+                <i class="fa-solid fa-circle-info text-amber-400 shrink-0"></i>
+                <span>في حالة عدم الرد، يُرجى معاودة الاتصال أو إرسال رسالة عبر واتساب للتواصل.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- قسم الصورة المعبّرة النظيفة (بدون أي نصوص أو شارات أو شعار K9) -->
+    <!-- ===================================================================== -->
+    <section class="relative -mt-6 sm:-mt-10 pb-10 sm:pb-14 z-20 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="group relative rounded-3xl overflow-hidden shadow-2xl shadow-slate-900/25 bg-slate-900 aspect-[16/10] sm:aspect-[21/9]">
+                <img src="watermarked_img_5174931184200662910.jpg"
+                     onerror="this.onerror=null; this.src='https://placehold.co/1600x700/0f172a/ffffff?text=Private+Security';"
+                     alt="رجل أمن خاص يمسك بكلب مالينوا على طريق محاط بالأشجار"
+                     class="w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- قسم شروط القبول الأساسية -->
+    <!-- ===================================================================== -->
+    <section id="requirements" class="py-10 sm:py-14 bg-white border-y border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-amber-600 font-bold text-sm">معايير الانتقاء</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">شروط القبول الأساسية</h2>
+                <p class="text-slate-600 text-sm mt-2">نرحب بالطاقات الجادة والمنضبطة للعمل الفوري بمواقع الحراسة</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/80 flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-slate-900 text-amber-400 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-file-shield"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 text-base">حسن السيرة والسلوك</h3>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">الأمانة، النزاهة، وسجل عدلي نظيف.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/80 flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-slate-900 text-amber-400 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 text-base">الانضباط والجدية</h3>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">احترام مواعيد العمل بدقة والالتزام بالتعليمات.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/80 flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-slate-900 text-amber-400 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-person-running"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 text-base">اللياقة واليقظة</h3>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">القدرة البدنية المناسبة واليقظة خلال 8 ساعات عمل.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-5 rounded-2xl border border-slate-200/80 flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-slate-900 text-amber-400 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-slate-900 text-base">التوفر الفوري</h3>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">الاستعداد للالتحاق المباشر وتوفر بطاقة التعريف الوطنية.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- قسم مسؤولي التوظيف الخمسة (5-Recruiter Contact Structure) -->
+    <!-- ===================================================================== -->
+    <section id="recruiters" class="py-12 sm:py-16 bg-slate-100/80 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-emerald-700 font-bold text-sm">التواصل المباشر</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-1">مسؤولو التوظيف</h2>
+                <p class="text-slate-600 text-sm mt-2">في حالة عدم الرد، يُرجى معاودة الاتصال أو إرسال رسالة عبر واتساب للتواصل.</p>
+            </div>
+
+            <!-- يتم توليد البطاقات الخمس عبر JavaScript لسهولة تعديل الأرقام من مكان واحد في الكود -->
+            <div id="recruiters-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- قسم استمارة التقديم المباشر عبر واتساب -->
+    <!-- ===================================================================== -->
+    <section id="apply-form" class="py-14 sm:py-20">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <div class="bg-white rounded-3xl shadow-xl shadow-slate-200/80 border border-slate-200 overflow-hidden">
+                <!-- رأس النموذج -->
+                <div class="bg-slate-900 text-white px-6 sm:px-10 py-8 border-b-4 border-emerald-500 flex items-center justify-between gap-4">
+                    <div>
+                        <h2 class="text-2xl sm:text-3xl font-black">استمارة طلب التوظيف</h2>
+                        <p class="text-slate-300 text-sm mt-1.5">املأ بياناتك واضغط إرسال لفتح واتساب مباشرة بدون حفظ بياناتك في المتصفح.</p>
+                    </div>
+                    <div class="hidden sm:flex w-14 h-14 rounded-2xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 items-center justify-center text-3xl shrink-0">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                </div>
+
+                <!-- جسم النموذج -->
+                <form id="recruitment-form" onsubmit="handleFormSubmit(event)" class="p-6 sm:p-10 space-y-6">
+                    <!-- صندوق التنبيه المخصص -->
+                    <div id="form-alert" class="hidden rounded-2xl p-4 text-sm font-bold flex items-center gap-3">
+                        <i id="form-alert-icon" class="fa-solid text-lg"></i>
+                        <span id="form-alert-text"></span>
+                    </div>
+
+                    <!-- الاسم الكامل ورقم الهاتف -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="fullName" class="block text-sm font-bold text-slate-800 mb-2">
+                                الاسم الكامل <span class="text-red-500">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400">
+                                    <i class="fa-solid fa-user"></i>
+                                </span>
+                                <input type="text" id="fullName" name="fullName" required placeholder="مثال: محمد العلوي"
+                                       class="w-full pr-10 pl-4 py-3 rounded-xl border border-slate-300 bg-slate-50/50 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none transition text-sm font-semibold">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="phone" class="block text-sm font-bold text-slate-800 mb-2">
+                                رقم الهاتف (واتساب) <span class="text-red-500">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-emerald-600">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </span>
+                                <input type="tel" id="phone" name="phone" required dir="ltr" placeholder="06 XX XX XX XX"
+                                       class="w-full pr-10 pl-4 py-3 rounded-xl border border-slate-300 bg-slate-50/50 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none transition text-sm font-semibold text-right">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- المدينة / منطقة العمل -->
+                    <div>
+                        <label for="city" class="block text-sm font-bold text-slate-800 mb-2">
+                            المدينة / منطقة العمل المفضلة <span class="text-red-500">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            <select id="city" name="city" required
+                                    class="w-full pr-10 pl-8 py-3 rounded-xl border border-slate-300 bg-slate-50/50 focus:bg-white focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 outline-none transition text-sm font-semibold appearance-none">
+                                <option value="" disabled selected>-- اختر منطقة العمل --</option>
+                                <option value="القنيطرة">القنيطرة</option>
+                                <option value="الغرب والنواحي">الغرب والنواحي</option>
+                                <option value="أم عزة / سكن بورحمة">أم عزة / سكن بورحمة</option>
+                            </select>
+                            <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 text-slate-400 pointer-events-none">
+                                <i class="fa-solid fa-chevron-down text-xs"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- فترة العمل -->
+                    <div>
+                        <label class="block text-sm font-bold text-slate-800 mb-2.5">
+                            فترة العمل (8 ساعات) <span class="text-red-500">*</span>
+                        </label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="shift" value="نهاري (8 ساعات)" class="peer sr-only" required>
+                                <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50/50 peer-checked:border-amber-500 peer-checked:bg-amber-50 text-center transition">
+                                    <i class="fa-solid fa-sun text-xl text-amber-500 mb-1"></i>
+                                    <span class="block font-extrabold text-slate-900 text-sm">نهاري</span>
+                                </div>
+                            </label>
+
+                            <label class="cursor-pointer">
+                                <input type="radio" name="shift" value="ليلي (8 ساعات)" class="peer sr-only">
+                                <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50/50 peer-checked:border-slate-900 peer-checked:bg-slate-900 peer-checked:text-white text-center transition">
+                                    <i class="fa-solid fa-moon text-xl text-indigo-400 mb-1"></i>
+                                    <span class="block font-extrabold text-sm">ليلي</span>
+                                </div>
+                            </label>
+
+                            <label class="cursor-pointer">
+                                <input type="radio" name="shift" value="مرن (نهار أو ليل)" class="peer sr-only" checked>
+                                <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50/50 peer-checked:border-emerald-600 peer-checked:bg-emerald-50 text-center transition">
+                                    <i class="fa-solid fa-arrows-rotate text-xl text-emerald-600 mb-1"></i>
+                                    <span class="block font-extrabold text-slate-900 text-sm">مرن</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- الخبرة -->
+                    <div>
+                        <label class="block text-sm font-bold text-slate-800 mb-2.5">
+                            الخبرة في مجال الأمن الخاص <span class="text-red-500">*</span>
+                        </label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <label class="flex items-center gap-2.5 cursor-pointer bg-slate-50 px-4 py-3 rounded-xl border border-slate-200 hover:border-emerald-500 transition">
+                                <input type="radio" name="experience" value="بدون خبرة" class="w-4 h-4 text-emerald-600 focus:ring-emerald-500" checked required>
+                                <span class="text-sm font-bold text-slate-800">بدون خبرة</span>
+                            </label>
+                            <label class="flex items-center gap-2.5 cursor-pointer bg-slate-50 px-4 py-3 rounded-xl border border-slate-200 hover:border-emerald-500 transition">
+                                <input type="radio" name="experience" value="لدي خبرة" class="w-4 h-4 text-emerald-600 focus:ring-emerald-500">
+                                <span class="text-sm font-bold text-slate-800">لدي خبرة</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- بطاقة التذكير الهام ونصائح لسرعة قبول الطلب -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <div class="bg-amber-50 border border-amber-300/80 rounded-2xl p-4 flex items-start gap-3">
+                            <div class="w-9 h-9 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xs sm:text-sm font-extrabold text-slate-900 mb-1">تذكير هام</h3>
+                                <p class="text-xs text-slate-700 leading-relaxed">
+                                    في حالة عدم الرد، يُرجى معاودة الاتصال على <a href="tel:+212618531547" class="font-mono font-bold underline" dir="ltr">0618531547</a> أو إرسال رسالة عبر واتساب للتواصل.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                            <h3 class="text-xs sm:text-sm font-extrabold text-slate-900 mb-2 flex items-center gap-1.5">
+                                <i class="fa-solid fa-lightbulb text-amber-500"></i>
+                                <span>نصائح لسرعة قبول الطلب</span>
+                            </h3>
+                            <ul class="space-y-1.5 text-xs text-slate-700 font-semibold">
+                                <li class="flex items-start gap-1.5">
+                                    <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
+                                    <span>كتابة الاسم ورقم الهاتف بشكل صحيح.</span>
+                                </li>
+                                <li class="flex items-start gap-1.5">
+                                    <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
+                                    <span>تحضير بطاقة التعريف الوطنية للمقابلة عند الطلب.</span>
+                                </li>
+                                <li class="flex items-start gap-1.5">
+                                    <i class="fa-solid fa-check text-emerald-600 mt-0.5"></i>
+                                    <span>إبقاء الهاتف متاحاً للرد على مكالمة أو رسالة مسؤول التوظيف.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- زر الإرسال المباشر -->
+                    <button type="submit"
+                            class="w-full bg-gradient-to-l from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white font-black text-base sm:text-lg py-4 px-6 rounded-2xl shadow-xl shadow-emerald-600/25 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>إرسال الطلب عبر واتساب</span>
+                    </button>
+                </form>
+
+                <!-- رسالة النجاح بعد الإرسال -->
+                <div id="submission-success" class="hidden p-8 sm:p-12 text-center space-y-5 bg-emerald-50/40">
+                    <div class="w-20 h-20 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-4xl mx-auto">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h3 class="text-2xl font-black text-slate-900">تم تجهيز طلبك للإرسال!</h3>
+                    <p class="text-slate-600 text-sm sm:text-base max-w-md mx-auto leading-relaxed">
+                        تم فتح <strong>واتساب</strong> بنص طلبك الجاهز. اضغط على زر <strong>«إرسال»</strong> داخل واتساب لتأكيد وصول الطلب إلى مسؤول التوظيف.
+                    </p>
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+                        <a id="retry-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-xl text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>فتح واتساب مرة أخرى</span>
+                        </a>
+                        <button type="button" onclick="resetApplicationForm()"
+                                class="w-full sm:w-auto bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-bold px-6 py-3 rounded-xl text-sm transition">
+                            إرسال طلب جديد
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- التذييل (Footer) -->
+    <!-- ===================================================================== -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-right">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-shield-halved text-amber-500 text-xl"></i>
+                <span class="font-bold text-white text-base">الدرع للأمن الخاص والحراسة</span>
+            </div>
+            <p class="text-xs sm:text-sm">
+                جميع الحقوق محفوظة &copy; 2026 - الأجر القانوني (SMIG) | 8 ساعات عمل | ذكور وإناث.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- زر واتساب العائم (Floating WhatsApp Button) -->
+    <!-- ===================================================================== -->
+    <a href="https://wa.me/212618531547?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A8%D8%B9%D8%B6%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D9%81%D9%8A%20%D8%B4%D8%B1%D9%83%D8%AA%D9%83%D9%85%20%D9%88%D9%85%D8%A7%D9%87%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D8%B7"
+       target="_blank" rel="noopener noreferrer"
+       title="تواصل معنا مباشرة عبر واتساب - 0618531547"
+       class="fixed bottom-5 left-5 z-40 bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 sm:w-auto sm:px-5 rounded-full shadow-2xl shadow-emerald-600/40 flex items-center justify-center gap-2.5 transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <span class="hidden sm:inline font-bold text-sm">واتساب مباشر</span>
+    </a>
+
+    <!-- ===================================================================== -->
+    <!-- JavaScript -->
+    <!-- ===================================================================== -->
+    <script>
+        // النص الموحد لرسالة واتساب المباشرة
+        const STANDARD_WHATSAPP_MESSAGE = 'السلام عليكم، أرغب في معرفة بعض المعلومات على العمل في شركتكم وماهية الشروط';
+        const PRIMARY_PHONE_INTL = '212618531547';
+
+        // هيكل مسؤولي التوظيف الخمسة (المسؤول 1 مفعل، والبقية جاهزة للتعديل مباشرة من هنا)
+        const RECRUITERS = [
+            {
+                name: 'مسؤول التوظيف 1 (الاستقبال الرئيسي)',
+                displayPhone: '0618531547',
+                intlPhone: '212618531547',
+                active: true
+            },
+            {
+                name: 'مسؤول التوظيف 2',
+                displayPhone: 'جاهز لإضافة الرقم',
+                intlPhone: '',
+                active: false
+            },
+            {
+                name: 'مسؤول التوظيف 3',
+                displayPhone: 'جاهز لإضافة الرقم',
+                intlPhone: '',
+                active: false
+            },
+            {
+                name: 'مسؤول التوظيف 4',
+                displayPhone: 'جاهز لإضافة الرقم',
+                intlPhone: '',
+                active: false
+            },
+            {
+                name: 'مسؤول التوظيف 5',
+                displayPhone: 'جاهز لإضافة الرقم',
+                intlPhone: '',
+                active: false
+            }
+        ];
+
+        // رسم بطاقات مسؤولي التوظيف الخمسة
+        function renderRecruiters() {
+            const grid = document.getElementById('recruiters-grid');
+            if (!grid) return;
+
+            const encodedMsg = encodeURIComponent(STANDARD_WHATSAPP_MESSAGE);
+
+            grid.innerHTML = RECRUITERS.map(rec => {
+                if (rec.active && rec.intlPhone) {
+                    return `
+                        <div class="bg-white rounded-2xl p-5 border-2 border-emerald-500/70 shadow-md flex flex-col justify-between gap-4">
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-1">
+                                    <span class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-xs font-extrabold px-2.5 py-1 rounded-full">
+                                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                                        مفعل الآن
+                                    </span>
+                                    <span class="font-mono font-bold text-slate-900 text-sm" dir="ltr">${rec.displayPhone}</span>
+                                </div>
+                                <h3 class="font-black text-slate-900 text-base mt-2">${rec.name}</h3>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <a href="https://wa.me/${rec.intlPhone}?text=${encodedMsg}" target="_blank" rel="noopener noreferrer"
+                                   class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-3 rounded-xl transition">
+                                    <i class="fa-brands fa-whatsapp text-base"></i>
+                                    <span>واتساب</span>
+                                </a>
+                                <a href="tel:+${rec.intlPhone}"
+                                   class="flex-1 inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold py-2.5 px-3 rounded-xl transition">
+                                    <i class="fa-solid fa-phone text-amber-400"></i>
+                                    <span>اتصال</span>
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                }
+
+                return `
+                    <div class="bg-white/75 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between gap-3 opacity-85">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-1">
+                                <span class="inline-flex items-center gap-1.5 bg-slate-200 text-slate-600 text-xs font-bold px-2.5 py-1 rounded-full">
+                                    قيد الإعداد
+                                </span>
+                                <span class="text-xs font-semibold text-slate-400">${rec.displayPhone}</span>
+                            </div>
+                            <h3 class="font-bold text-slate-700 text-base mt-2">${rec.name}</h3>
+                        </div>
+                        <p class="text-xs text-slate-500">يمكن تفعيل الرقم مباشرة من مصفوفة <code class="font-mono bg-slate-100 px-1 rounded">RECRUITERS</code> في الكود.</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // عرض تنبيه داخل النموذج
+        function showFormAlert(message, type = 'error') {
+            const alertBox = document.getElementById('form-alert');
+            const alertIcon = document.getElementById('form-alert-icon');
+            const alertText = document.getElementById('form-alert-text');
+
+            alertBox.classList.remove('hidden', 'bg-red-50', 'text-red-700', 'border', 'border-red-200', 'bg-emerald-50', 'text-emerald-700', 'border-emerald-200');
+            alertIcon.classList.remove('fa-circle-exclamation', 'fa-circle-check');
+
+            if (type === 'error') {
+                alertBox.classList.add('bg-red-50', 'text-red-700', 'border', 'border-red-200');
+                alertIcon.classList.add('fa-circle-exclamation');
+            } else {
+                alertBox.classList.add('bg-emerald-50', 'text-emerald-700', 'border', 'border-emerald-200');
+                alertIcon.classList.add('fa-circle-check');
+            }
+
+            alertText.textContent = message;
+            alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        // معالجة إرسال النموذج مباشرة عبر واتساب (دون تخزين محلي)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            const fullName = document.getElementById('fullName').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const city = document.getElementById('city').value;
+            const shift = document.querySelector('input[name="shift"]:checked')?.value || 'غير محدد';
+            const experience = document.querySelector('input[name="experience"]:checked')?.value || 'غير محدد';
+
+            if (!fullName || !phone || !city) {
+                showFormAlert('يرجى ملء جميع الحقول المطلوبة.', 'error');
+                return;
+            }
+
+            const message =
+                `*طلب توظيف جديد - عون أمن خاص*\n` +
+                `----------------------------------\n` +
+                `الاسم الكامل: ${fullName}\n` +
+                `رقم الهاتف: ${phone}\n` +
+                `منطقة العمل المفضلة: ${city}\n` +
+                `فترة العمل: ${shift}\n` +
+                `الخبرة: ${experience}\n` +
+                `----------------------------------\n` +
+                `${STANDARD_WHATSAPP_MESSAGE}`;
+
+            const whatsappUrl = `https://wa.me/${PRIMARY_PHONE_INTL}?text=${encodeURIComponent(message)}`;
+
+            document.getElementById('form-alert').classList.add('hidden');
+            document.getElementById('recruitment-form').classList.add('hidden');
+            document.getElementById('submission-success').classList.remove('hidden');
+            document.getElementById('retry-whatsapp-link').href = whatsappUrl;
+
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        // إعادة تعيين الاستمارة لإرسال طلب جديد
+        function resetApplicationForm() {
+            document.getElementById('recruitment-form').reset();
+            document.getElementById('submission-success').classList.add('hidden');
+            document.getElementById('recruitment-form').classList.remove('hidden');
+            document.getElementById('form-alert').classList.add('hidden');
+        }
+
+        // تشغيل الدوال عند تحميل الصفحة
+        window.addEventListener('DOMContentLoaded', () => {
+            renderRecruiters();
+        });
+    </script>
+</body>
+</html>
